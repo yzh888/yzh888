@@ -50,5 +50,8 @@ Backend engineer by background, currently building LLM-based agents and looking 
 <a href="https://github.com/yzh888/2026_Capstone"><img height="280" alt="WorkShop AI - service search" src="assets/workshop-search.png" /></a>
 <a href="https://github.com/yzh888/2026_Capstone"><img height="280" alt="WorkShop AI - AI Assistant" src="assets/workshop-ai-assistant.png" /></a>
 
+<a href="https://github.com/yzh888/AI-Compliance-System"><img height="280" alt="AI Compliance System - case page with live agent activity and human review" src="assets/compliance-case.png" /></a>
+<a href="https://github.com/yzh888/AI-Compliance-System"><img height="280" alt="AI Compliance System - Policy Agent findings with verbatim regulator quotes" src="assets/compliance-findings.png" /></a>
+
 
 
