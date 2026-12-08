@@ -26,6 +26,8 @@ Backend engineer by background, currently building LLM-based agents and looking 
 
 | Project | What it is | Stack |
 |---|---|---|
+| [AI-Compliance-System](https://github.com/yzh888/AI-Compliance-System) | Multi-agent LLM system that reviews contracts, scans websites and tracks regulator changes for small businesses | FastAPI · React · LLM agents |
+| [WorkShop AI](https://github.com/yzh888/2026_Capstone) | AI-driven local services marketplace for an industry client; backend lead | Node.js · PostgreSQL · Docker |
 | [EyeControl](https://github.com/yzh888/EyeControl) | Hands-free cursor control using webcam eye tracking | MediaPipe · PyAutoGUI · Python |
 | [LipReader-Mini](https://github.com/yzh888/LipReader-Mini) | A simplified lip-reading demo from webcam video | Python · computer vision |
 | [pygame](https://github.com/yzh888/pygame) | 2D side-scrolling platformer built from scratch | Python · Pygame |
