@@ -46,8 +46,9 @@ Backend engineer by background, currently building LLM-based agents and looking 
 
 
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/d7221f1f-5d1a-48f0-a703-1cd57acd3430" />
-<a href="https://github.com/yzh888/2026_Capstone"><img width="420" alt="WorkShop AI - service search" src="https://raw.githubusercontent.com/yzh888/2026_Capstone/main/images/18-customer-search-results.png" /></a>
-<a href="https://github.com/yzh888/2026_Capstone"><img width="420" alt="WorkShop AI - AI Assistant" src="https://raw.githubusercontent.com/yzh888/2026_Capstone/main/images/19-customer-ai-assistant-en.png" /></a>
+
+<a href="https://github.com/yzh888/2026_Capstone"><img height="280" alt="WorkShop AI - service search" src="assets/workshop-search.png" /></a>
+<a href="https://github.com/yzh888/2026_Capstone"><img height="280" alt="WorkShop AI - AI Assistant" src="assets/workshop-ai-assistant.png" /></a>
 
 
 
