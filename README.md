@@ -56,7 +56,7 @@ Backend engineer by background, currently building LLM-based agents and looking 
 <p align="center">
   <img height="140" alt="Hand-tracking game" src="https://github.com/user-attachments/assets/9e57515c-a804-46a5-bbc1-c34aebdc49eb" />
   <img height="140" alt="Hand-tracking game, combo" src="https://github.com/user-attachments/assets/da87f415-6114-48e3-873c-ebf4d18a9894" />
-  <img height="140" alt="Drowsiness detection" src="https://github.com/user-attachments/assets/fc727d35-7375-4daa-bddd-586ddf6c6c2b" />
+  <img width="195" height="140" alt="Drowsiness detection" src="https://github.com/user-attachments/assets/fc727d35-7375-4daa-bddd-586ddf6c6c2b" />
 </p>
 
 <p align="center">
