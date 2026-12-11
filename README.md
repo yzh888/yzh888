@@ -26,6 +26,7 @@ Backend engineer by background, currently building LLM-based agents and looking 
 
 | Project | What it is | Stack |
 |---|---|---|
+| [Starlit Memories](https://github.com/yzh888/starlit-memories) · [▶ play](https://yzh888.github.io/starlit-memories/) | 3D particle Christmas tree for your photos, controlled with hand gestures | Three.js · WebGL shaders · MediaPipe |
 | [AI-Compliance-System](https://github.com/yzh888/AI-Compliance-System) | Multi-agent LLM system that reviews contracts, scans websites and tracks regulator changes for small businesses | FastAPI · React · LLM agents |
 | [WorkShop AI](https://github.com/yzh888/2026_Capstone) | AI-driven local services marketplace for an industry client; backend lead | Node.js · PostgreSQL · Docker |
 | [EyeControl](https://github.com/yzh888/EyeControl) | Hands-free cursor control using webcam eye tracking | MediaPipe · PyAutoGUI · Python |
@@ -37,23 +38,36 @@ Backend engineer by background, currently building LLM-based agents and looking 
 
 ### Portfolio
 
-<img width="145" height="104" alt="image" src="https://github.com/user-attachments/assets/fc727d35-7375-4daa-bddd-586ddf6c6c2b" />
-<img width="337" height="188" alt="image" src="https://github.com/user-attachments/assets/9e57515c-a804-46a5-bbc1-c34aebdc49eb" />
-<img width="329" height="152" alt="image" src="https://github.com/user-attachments/assets/da87f415-6114-48e3-873c-ebf4d18a9894" />
+<p align="center">
+  <a href="https://yzh888.github.io/starlit-memories/"><img height="260" alt="Starlit Memories - pinching to pull a photo out of the galaxy" src="https://github.com/yzh888/starlit-memories/raw/main/docs/photo-grab.gif" /></a>
+  <img height="260" alt="Cloud file manager" src="https://github.com/user-attachments/assets/be4e2cae-2c06-4fe8-b9f6-549b4979c874" />
+</p>
 
-<img width="400" height="430" alt="image" src="https://github.com/user-attachments/assets/8ef66037-5fe1-46e0-ba5f-767bf9357325" />
-<img width="420" height="512" alt="79744e6d-1288-49a0-8181-11e22a2a4774" src="https://github.com/user-attachments/assets/986f2147-bed1-4b5a-8581-fdd193883a18" />
-<img width="470" height="300" alt="image" src="https://github.com/user-attachments/assets/be4e2cae-2c06-4fe8-b9f6-549b4979c874" />
-<img width="281" height="308" alt="image" src="https://github.com/user-attachments/assets/2054103b-8c9d-429b-a3c7-16a306ec60d1" />
+<p align="center">
+  <img height="300" alt="Fitness app UI" src="https://github.com/user-attachments/assets/8ef66037-5fe1-46e0-ba5f-767bf9357325" />
+  <img height="300" alt="Store assistant chatbot" src="https://github.com/user-attachments/assets/986f2147-bed1-4b5a-8581-fdd193883a18" />
+</p>
 
+<p align="center">
+  <img height="360" alt="Online ordering mini program" src="https://github.com/user-attachments/assets/d7221f1f-5d1a-48f0-a703-1cd57acd3430" />
+  <img height="360" alt="Face-tracking effect app" src="https://github.com/user-attachments/assets/2054103b-8c9d-429b-a3c7-16a306ec60d1" />
+</p>
 
-<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/d7221f1f-5d1a-48f0-a703-1cd57acd3430" />
+<p align="center">
+  <img height="140" alt="Hand-tracking game" src="https://github.com/user-attachments/assets/9e57515c-a804-46a5-bbc1-c34aebdc49eb" />
+  <img height="140" alt="Hand-tracking game, combo" src="https://github.com/user-attachments/assets/da87f415-6114-48e3-873c-ebf4d18a9894" />
+  <img height="140" alt="Drowsiness detection" src="https://github.com/user-attachments/assets/fc727d35-7375-4daa-bddd-586ddf6c6c2b" />
+</p>
 
-<a href="https://github.com/yzh888/2026_Capstone"><img height="280" alt="WorkShop AI - service search" src="assets/workshop-search.png" /></a>
-<a href="https://github.com/yzh888/2026_Capstone"><img height="280" alt="WorkShop AI - AI Assistant" src="assets/workshop-ai-assistant.png" /></a>
+<p align="center">
+  <a href="https://github.com/yzh888/2026_Capstone"><img height="230" alt="WorkShop AI - service search" src="assets/workshop-search.png" /></a>
+  <a href="https://github.com/yzh888/2026_Capstone"><img height="230" alt="WorkShop AI - AI Assistant" src="assets/workshop-ai-assistant.png" /></a>
+</p>
 
-<a href="https://github.com/yzh888/AI-Compliance-System"><img height="280" alt="AI Compliance System - case page with live agent activity and human review" src="assets/compliance-case.png" /></a>
-<a href="https://github.com/yzh888/AI-Compliance-System"><img height="280" alt="AI Compliance System - Policy Agent findings with verbatim regulator quotes" src="assets/compliance-findings.png" /></a>
+<p align="center">
+  <a href="https://github.com/yzh888/AI-Compliance-System"><img height="230" alt="AI Compliance System - case page with live agent activity and human review" src="assets/compliance-case.png" /></a>
+  <a href="https://github.com/yzh888/AI-Compliance-System"><img height="230" alt="AI Compliance System - Policy Agent findings with verbatim regulator quotes" src="assets/compliance-findings.png" /></a>
+</p>
 
 
 
