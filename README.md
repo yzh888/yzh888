@@ -26,6 +26,7 @@ Backend engineer by background, currently building LLM-based agents and looking 
 
 | Project | What it is | Stack |
 |---|---|---|
+| [TileTour 360](https://github.com/yzh888/tile-tour-360) · [▶ try](https://yzh888.github.io/tile-tour-360/) | Tile showroom for a family business: walk through 3D rooms, swap floor and wall tiles, re-tile your own room photo, get a materials quote | Three.js · path tracing · in-browser AI (SegFormer, SAM) |
 | [Starlit Memories](https://github.com/yzh888/starlit-memories) · [▶ play](https://yzh888.github.io/starlit-memories/) | 3D particle Christmas tree for your photos, controlled with hand gestures | Three.js · WebGL shaders · MediaPipe |
 | [AI-Compliance-System](https://github.com/yzh888/AI-Compliance-System) | Multi-agent LLM system that reviews contracts, scans websites and tracks regulator changes for small businesses | FastAPI · React · LLM agents |
 | [WorkShop AI](https://github.com/yzh888/2026_Capstone) | AI-driven local services marketplace for an industry client; backend lead | Node.js · PostgreSQL · Docker |
@@ -37,6 +38,11 @@ Backend engineer by background, currently building LLM-based agents and looking 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=yzh888&show_icons=true&hide_border=true&theme=default)
 
 ### Portfolio
+
+<p align="center">
+  <a href="https://yzh888.github.io/tile-tour-360/"><img height="300" alt="TileTour 360 - swapping tiles in 3D rooms and in a room photo on a phone" src="https://github.com/yzh888/tile-tour-360/raw/main/docs/demo.gif" /></a>
+  <a href="https://yzh888.github.io/tile-tour-360/"><img height="300" alt="TileTour 360 - path-traced living room" src="https://github.com/yzh888/tile-tour-360/raw/main/docs/hd.jpg" /></a>
+</p>
 
 <p align="center">
   <a href="https://yzh888.github.io/starlit-memories/"><img height="260" alt="Starlit Memories - pinching to pull a photo out of the galaxy" src="https://github.com/yzh888/starlit-memories/raw/main/docs/photo-grab.gif" /></a>
